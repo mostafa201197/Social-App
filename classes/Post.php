@@ -109,7 +109,7 @@ if ($user_details_query) {
                         $interval = $start_date->diff($end_date); //difrent between dates
                         
                         if($interval->y >= 1){
-                            if($interval == 1)
+                            if($interval->y == 1)
                                 $time_message = $interval->y . " year ago";
                             else
                                 $time_message = $interval->y . " years ago";
